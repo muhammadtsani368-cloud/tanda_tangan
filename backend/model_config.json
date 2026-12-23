@@ -1,0 +1,14 @@
+{
+  "model_version": "siamese-resnet18-v0-uncalibrated",
+  "backbone": "resnet18",
+  "embedding_dim": 128,
+  "input_size": [224, 224],
+  "mode_input": "grayscale_bg_removed",
+  "min_area_ratio": 0.0003,
+  "t_eer": 80.0,
+  "t_bawah": 75.0,
+  "t_atas": 85.0,
+  "d_genuine_max": 0.3,
+  "d_forged_min": 0.5,
+  "weights_path": "weights/siamese_signature.pt"
+}
